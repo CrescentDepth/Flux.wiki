@@ -15,5 +15,5 @@ Classes are built in an orderly way. Here is a diagram that explains it:
 | `Andrexial` | . | `Esmerelda` | . | `Core` | . | `Calculation` | . | etc. |
 | `System` | . | `Console` | . | `WriteLine("cats are better than dogs")` | . | N/A | . | N/A |
 
-Obviously, classes don't necessarily need to be executable functions, they can also be variables. E.g.: `System.Console.Enabled` will return a boolean value. Do not attempt to edit System variables as they may cause breakage. 
+Obviously, classes don't necessarily need to be executable functions, they can also be variables. E.g.: `System.Console.Enabled` will return a boolean value.
 ###### 📝 `System.Console.Enabled` is partially immutable, meaning while it can be changed, changing the variable will not change the state of the logger; in this case, use `System.Console.Enable()` or `System.Console.Disable()` appropriately. (this will of course change the variable `System.Console.Enabled`.)
