@@ -1,6 +1,6 @@
 # 📖 Documentation
 ---
 ### [[Classes|classes]]
-> [`System`](classes/system)
+> [`System`](classes.system)
 >
-> [`Andrexial`](classes/andrexial)
+> [`Andrexial`](classes.andrexial)
