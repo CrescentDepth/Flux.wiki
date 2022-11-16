@@ -3,7 +3,7 @@
 ### [[🏡 Home|home]]
 > `no subdirectories`
 
-### [[🗃️ Classes|classes]]
+### [[🗃️ Foundation|classes]]
 > [`System`](classes.system)
 >
 > [`Andrexial`](classes.andrexial)
