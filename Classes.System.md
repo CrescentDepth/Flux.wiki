@@ -1,5 +1,11 @@
 # 🔧 System
 
+## ⚖️ License
+
+Copyright (c) 2022 Depth
+
+Licensed under the Depth Free License
+
 ---
 
 **The System class contains basic System functionality (e.g. calculation, logging, etc.)**
