@@ -4,7 +4,7 @@
 
 Copyright (c) 2022 Depth
 
-Licensed under the Depth Free License
+Licensed under the Depth Liberum Modularis
 
 ---
 
