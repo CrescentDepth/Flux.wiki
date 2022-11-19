@@ -18,5 +18,5 @@ You can call `System.Console.WriteLine(YourLog)` to print a new line of custom l
 ### ⏱️ `System.Chronology`
 
 The `System.Chronology` module contains functions to-do with the time and date.
-You can call `System.Chronology.Time(TimeZone)` to get the time (24 hr) in a specific time zone. If you input nothing, a time zone will be set to **UCT**.
+You can call `System.Chronology.Time(`Local/UCT`)` to get the time (24 hr) in a specific time zone. If you input nothing, a time zone will be set to **UCT**.
 You can also use `System.Chronology.Date(TimeZone)` (always Gregorian), `System.Chronology.TimeStamp(TimeZone)` or `System.Chronology.TimeSinceEpoch()` (this is system-calculated) appropriately for your use case.
