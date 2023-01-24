@@ -12,7 +12,7 @@ Classes are built in an orderly way. Here is a diagram that explains it:
 
 | Organisation | . | Package name | . | Module | . | Submodule | . | Etcetera |
 |---|---|---|---|---|---|---|---|---|
-| `Andrexial` | . | `Esmerelda` | . | `Core` | . | `Calculation` | . | etc. |
+| `Riverside.Depth` | . | `Esmerelda` | . | `Core` | . | `Calculation` | . | `Difference(a, b)` |
 | `System` | . | `Console` | . | `WriteLine("cats are better than dogs")` | . | N/A | . | N/A |
 
 Obviously, classes don't necessarily need to be executable functions, they can also be variables. E.g.: `System.Console.Enabled` will return a boolean value.
